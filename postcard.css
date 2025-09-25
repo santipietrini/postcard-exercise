@@ -1,0 +1,52 @@
+
+.icono {
+      width: 100px;
+      height: 100px;
+      float: right;
+      margin-left: 15px;
+    }
+
+body {
+    background-color: black;
+    width: 450px;
+    height: 900px;
+    margin: auto;
+    margin-top: 300px;
+}
+
+.posttitle {
+    background-color: white;
+    width: 500px;
+    height: 300px;
+}
+
+ol {
+    display: flex;
+    align-items: left;
+    margin-bottom: 10px;
+    flex-direction: column;
+}
+
+button{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100px;
+    height: 40px;
+}
+
+.mi-parrafo{
+    margin-left: 10px;
+}
+
+.otro-parrafo{
+    margin-left: 10px;
+}
+
+.titulo {
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+
+
